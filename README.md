@@ -1,4 +1,4 @@
 # test-collaboration
 
-### this is a seperate branch so we don't mess up the main branch
-- idk what to write
+### This is supposed to not make any conflicts
+- this is my first line, I'm hawra
